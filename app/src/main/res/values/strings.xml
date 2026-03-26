@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">lab5</string>
+    <string name="c_f"><![CDATA[C<--->F]]></string>
+    <string name="km_miles"><![CDATA[KM<--->MILES]]></string>
+</resources>
